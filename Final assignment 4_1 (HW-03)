@@ -15,9 +15,9 @@ LOGGING = {
         'custom-format-W': {
             'format': '%(asctime)s %(levelname)s %(message)s %(pathname)s'
         },
-        # ERROR и CRITICAL — время, уровень, сообщение, путь к файлу.
+        # ERROR и CRITICAL — время, уровень, сообщение, путь к файлу и стек вызовов.
         'custom-format-EC': {
-            'format': '%(asctime)s %(levelname)s %(message)s %(pathname)s'
+            'format': '%(asctime)s %(levelname)s %(message)s %(pathname)s %(stack_info)s'
         },
         # Для почты — время, уровень, сообщение, путь к файлу.
         'email_format': {
